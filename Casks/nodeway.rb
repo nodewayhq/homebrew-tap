@@ -1,8 +1,8 @@
 cask "nodeway" do
   arch arm: "mac", intel: "mac-x64"
 
-  version "0.3.13"
-  sha256 arm: "77a35a013b38f549911c5ba825206de5913af6e99fbeb5cd60ce24a851433bd3", intel: "79f79249f438bdfd0170bbc81736d314cead121162aea93ea153fa3d0862360f"
+  version "0.3.14"
+  sha256 arm: "141b0e5db2a810c63359a2ac440128a196e02bdee51a7e5062c3c311e7e9c1c1", intel: "1e787b889950971a2f3734e60d7a93e21d336c5ef945787a01dd729454f648f6"
 
   url "https://nodeway.app/download/#{arch}?v=#{version}"
   name "Nodeway"
